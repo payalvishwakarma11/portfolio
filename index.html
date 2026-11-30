@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Payal Vishwakarma | Web Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Payal Vishwakarma, a fresher web developer from Bhopal skilled in HTML, CSS, JavaScript and React. Open to web development internships.">
+  <meta name="theme-color" content="#070B1A">
+  <meta property="og:title" content="Payal Vishwakarma | Web Developer Portfolio">
+  <meta property="og:description" content="Responsive websites and web apps built with HTML, CSS, JavaScript and React. Open to web development internships.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Payal Vishwakarma","jobTitle":"Web Developer","address":{"@type":"PostalAddress","addressLocality":"Bhopal","addressCountry":"IN"},"sameAs":["https://github.com/payalvishwakarma11","https://www.linkedin.com/in/payalvishwakarma01"]}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <div class="wrap nav-in">
+      <a class="logo" href="#top" aria-label="Payal Vishwakarma, home"><span class="logo-mark">PV</span><span class="logo-name">Payal V.</span></a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+      <nav id="menu" class="menu" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+        <a class="pdf-link" data-download href="assets/Payal_Vishwakarma_Portfolio.pdf" download>PDF Portfolio</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="orb o1" aria-hidden="true"></div>
+      <div class="orb o2" aria-hidden="true"></div>
+      <div class="orb o3" aria-hidden="true"></div>
+      <div class="grid-bg" aria-hidden="true"></div>
+      <div class="wrap hero-in">
+        <div class="hero-copy">
+          <p class="badge"><span class="dot"></span> Available immediately · Open to internships</p>
+          <h1>Payal<br>Vishwakarma</h1>
+          <p class="role">Web Developer | Frontend Developer</p>
+          <p class="headline">Building Modern, Responsive &amp; User-Friendly Web Experiences.</p>
+          <p class="intro" id="intro"></p>
+          <div class="cta">
+            <a class="btn primary" href="#projects">View My Projects</a>
+            <a class="btn ghost" href="#contact">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="code glass">
+            <div class="code-bar"><i></i><i></i><i></i><span>payal.js</span></div>
+<pre><code><span class="k">const</span> <span class="v">payal</span> = {
+  <span class="p">role</span>: <span class="s">"Frontend Developer"</span>,
+  <span class="p">stack</span>: [<span class="s">"HTML5"</span>, <span class="s">"CSS3"</span>,
+          <span class="s">"JavaScript"</span>, <span class="s">"React"</span>],
+  <span class="p">learning</span>: [<span class="s">"WordPress"</span>, <span class="s">"PHP"</span>],
+  <span class="p">availability</span>: <span class="s">"Immediate"</span>,
+  <span class="p">lookingFor</span>: <span class="s">"Web Dev Internship"</span>
+};<span class="cursor"></span></code></pre>
+          </div>
+          <div class="float f1 glass">&lt;/&gt; Responsive</div>
+          <div class="float f2 glass">React.js</div>
+          <div class="float f3 glass">Git &amp; GitHub</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="sec">
+      <div class="wrap">
+        <p class="eyebrow">About me</p>
+        <h2>Learning by building real things</h2>
+        <div class="about-grid">
+          <div class="about-text" id="about-text"></div>
+          <div class="facts glass" id="facts"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="sec">
+      <div class="wrap">
+        <p class="eyebrow">Technical skills</p>
+        <h2>What I work with</h2>
+        <div class="skills" id="skills-grid"></div>
+        <div class="learning glass">
+          <span class="learning-label">Currently learning</span>
+          <ul id="learning-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="sec">
+      <div class="wrap">
+        <p class="eyebrow">Featured projects</p>
+        <h2>Things I have built</h2>
+        <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+        <div class="projects" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <section id="bring" class="sec">
+      <div class="wrap">
+        <p class="eyebrow">What I bring</p>
+        <h2>What you get with me</h2>
+        <div class="bring" id="bring-grid"></div>
+      </div>
+    </section>
+
+    <section id="education" class="sec">
+      <div class="wrap">
+        <p class="eyebrow">Education</p>
+        <h2>Where I studied</h2>
+        <div class="edu" id="edu-list"></div>
+        <ul class="certs" id="certs-list" aria-label="Certifications"></ul>
+      </div>
+    </section>
+
+    <section id="contact" class="sec">
+      <div class="wrap">
+        <div class="contact glass">
+          <p class="eyebrow">Contact</p>
+          <h2>Let's build something together</h2>
+          <p class="contact-lead">I am available immediately for a web development internship. Write to me or find me online.</p>
+          <div class="contact-rows" id="contact-rows"></div>
+          <div class="cta">
+            <a class="btn primary" id="contact-btn" href="#">Email Me</a>
+            <a class="btn ghost" data-download href="assets/Payal_Vishwakarma_Portfolio.pdf" download>Download PDF Portfolio</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap"><span id="foot-name"></span> · <span id="foot-year"></span> · Built with HTML, CSS and JavaScript</div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
